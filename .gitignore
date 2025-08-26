@@ -1,0 +1,61 @@
+# .gitignore
+# Compiled binaries
+bin/
+build/
+*.o
+*.so
+*.a
+
+# Executable files
+main
+ar-app
+client
+server
+
+# CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Log files and traces
+traces/
+logs/
+*.log
+*.csv
+
+# Dataset files (usually large)
+dataset/
+*.mp4
+*.avi
+*.mov
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Package files
+*.deb
+*.rpm
+*.tar.gz
+*.zip
+
+# Coverage files
+*.gcov
+*.gcda
+*.gcno
+
+# Valgrind files
+*.memcheck
